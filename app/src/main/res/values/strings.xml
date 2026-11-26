@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Video Downloader</string>
+    <string name="subtitle">Link paste karo, video phone mein save ho jayegi</string>
+    <string name="url_hint">Video ka link yahan paste karo</string>
+    <string name="paste">Paste</string>
+    <string name="download">Download</string>
+    <string name="cancel">Cancel</string>
+    <string name="update_engine">Update yt-dlp</string>
+    <string name="status_idle">Link paste karke Download dabao.</string>
+    <string name="footer">Sirf wahi videos download karo jo tumhare apne hon ya jinki permission ho. Download na ho toh \"Update yt-dlp\" dabao.</string>
+</resources>
